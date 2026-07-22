@@ -118,19 +118,25 @@ export const Step5Upsell: React.FC<Step5UpsellProps> = ({
 
       {/* Action Buttons */}
       <div className="space-y-2 pt-2">
-        <button
-          onClick={onAcceptPremium}
-          className="w-full bg-[#10b981] hover:bg-[#059669] active:scale-98 text-white font-black text-xs sm:text-sm py-4 px-5 rounded-2xl shadow-xl shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer uppercase tracking-wider"
+        <a
+          href="https://pay.cakto.com.br/hitvdz5"
+          onClick={(e) => {
+            if (onAcceptPremium) onAcceptPremium();
+          }}
+          className="w-full bg-[#10b981] hover:bg-[#059669] active:scale-98 text-white font-black text-xs sm:text-sm py-4 px-5 rounded-2xl shadow-xl shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer uppercase tracking-wider text-center"
         >
           <span>QUERO A OFERTA PREMIUM R$37</span>
-        </button>
+        </a>
 
-        <button
-          onClick={onDeclineToBasic}
-          className="w-full bg-slate-100 hover:bg-slate-200 active:scale-98 text-slate-600 font-bold text-xs py-3 px-4 rounded-xl transition-all text-center cursor-pointer"
+        <a
+          href="https://pay.cakto.com.br/fuz2235_996070"
+          onClick={(e) => {
+            if (onDeclineToBasic) onDeclineToBasic();
+          }}
+          className="w-full bg-slate-100 hover:bg-slate-200 active:scale-98 text-slate-600 font-bold text-xs py-3 px-4 rounded-xl transition-all text-center block cursor-pointer"
         >
           Não obrigado, prefiro o Pacote Básico por R$ 27,90
-        </button>
+        </a>
       </div>
 
       {/* Security Note */}

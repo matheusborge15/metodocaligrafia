@@ -37,12 +37,12 @@ export default function App() {
 
   const handleAcceptPremium = () => {
     setSelectedPlan('premium');
-    setCurrentStep(6); // Go to checkout
+    window.location.href = 'https://pay.cakto.com.br/hitvdz5';
   };
 
   const handleDeclineToBasic = () => {
     setSelectedPlan('basic');
-    setCurrentStep(6); // Go to checkout
+    window.location.href = 'https://pay.cakto.com.br/fuz2235_996070';
   };
 
   return (
