@@ -14,7 +14,7 @@ export const Step6Checkout: React.FC<Step6CheckoutProps> = ({ planType, onSucces
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isCompleted, setIsCompleted] = useState(false);
 
-  const price = planType === 'premium' ? '37,00' : '27,00';
+  const price = planType === 'premium' ? '37,00' : '27,90';
   const planTitle = planType === 'premium' ? 'Pacote Premium Escrita Perfeita' : 'Pacote Básico Escrita Perfeita';
 
   const handleSubmitOrder = (e: React.FormEvent) => {

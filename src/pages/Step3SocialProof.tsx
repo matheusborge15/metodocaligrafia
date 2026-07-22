@@ -1,13 +1,11 @@
-import React, { useState } from 'react';
-import { ArrowRight, Play, CheckCircle2, Star, Sparkles, Brain, Hand, Lightbulb, Smile, Zap } from 'lucide-react';
-import handwritingSample from '../assets/images/handwriting_sample_1784688916997.jpg';
+import React from 'react';
+import { ArrowRight, Star, Brain, Hand, Lightbulb, Smile, Zap } from 'lucide-react';
 
 interface Step3SocialProofProps {
   onNext: () => void;
 }
 
 export const Step3SocialProof: React.FC<Step3SocialProofProps> = ({ onNext }) => {
-  const [isPlayingVideo, setIsPlayingVideo] = useState(false);
 
   return (
     <div className="space-y-5">
@@ -25,9 +23,12 @@ export const Step3SocialProof: React.FC<Step3SocialProofProps> = ({ onNext }) =>
       <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3 space-y-2 shadow-2xs">
         <div className="flex items-center justify-between border-b border-slate-200/80 pb-2">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center border border-emerald-300">
-              CM
-            </div>
+            <img
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80"
+              alt="Carolina Mendes"
+              className="w-9 h-9 rounded-full object-cover border border-emerald-400 shadow-xs"
+              referrerPolicy="no-referrer"
+            />
             <div>
               <span className="text-xs font-bold text-slate-900 block leading-none">
                 Carolina Mendes
@@ -47,47 +48,34 @@ export const Step3SocialProof: React.FC<Step3SocialProofProps> = ({ onNext }) =>
         </p>
 
         {/* Photo Proof */}
-        <div className="rounded-xl overflow-hidden border border-slate-200 aspect-[16/9] bg-white">
+        <div className="rounded-xl overflow-hidden border border-slate-200 aspect-[16/10] bg-white">
           <img
-            src={handwritingSample}
-            alt="Resultado de aluna no caderno"
+            src="https://i.ibb.co/DfsZmpfy/Chat-GPT-Image-22-de-jul-de-2026-12-57-24.png"
+            alt="Caderno com exercícios"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
         </div>
       </div>
 
-      {/* Video Testimonial Card */}
-      <div className="bg-slate-900 rounded-2xl overflow-hidden shadow-lg border border-slate-800 relative group aspect-[16/9] flex items-center justify-center">
-        {!isPlayingVideo ? (
-          <>
-            <img
-              src={handwritingSample}
-              alt="Depoimento em Vídeo"
-              className="w-full h-full object-cover opacity-60"
-              referrerPolicy="no-referrer"
-            />
-            <button
-              onClick={() => setIsPlayingVideo(true)}
-              className="absolute w-14 h-14 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center shadow-xl transform transition-transform hover:scale-110 cursor-pointer"
-            >
-              <Play className="w-6 h-6 fill-white ml-1" />
-            </button>
-            <div className="absolute bottom-2 left-2 right-2 bg-black/60 backdrop-blur-xs text-white text-[10px] font-medium py-1 px-2 rounded-lg text-center">
-              ▶ Aperte o play para ver o depoimento real da aluna
-            </div>
-          </>
-        ) : (
-          <div className="p-4 text-center text-white space-y-2">
-            <p className="text-xs font-semibold">"A transformação da minha escrita foi impressionante!"</p>
-            <button
-              onClick={() => setIsPlayingVideo(false)}
-              className="text-[10px] text-slate-400 underline cursor-pointer"
-            >
-              Fechar vídeo
-            </button>
-          </div>
-        )}
+      {/* Video Section Header & Embed */}
+      <div className="space-y-2 pt-2">
+        <div className="text-center">
+          <span className="text-xs sm:text-sm font-black bg-red-100 text-red-600 px-3 py-1 rounded-lg inline-block uppercase tracking-wide border border-red-200 shadow-2xs">
+            O QUE VOCÊ VAI RECEBER:
+          </span>
+        </div>
+
+        {/* YouTube Video Player */}
+        <div className="rounded-2xl overflow-hidden shadow-lg border border-slate-200 bg-black aspect-[9/16] max-w-[280px] mx-auto">
+          <iframe
+            src="https://www.youtube.com/embed/xXjoEQyEERU"
+            title="O que você vai receber - Método Escrita Perfeita"
+            className="w-full h-full border-0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        </div>
       </div>
 
       {/* Benefits Checklist */}

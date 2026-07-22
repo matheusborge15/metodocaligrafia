@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, ShieldCheck, ChevronDown, ChevronUp, Check, Lock } from 'lucide-react';
-import calligraphyMockup from '../assets/images/calligraphy_mockup_1784688905296.jpg';
 import { FAQ_ITEMS } from '../data/funnelData';
 
 interface Step4OfferProps {
@@ -64,8 +63,8 @@ export const Step4Offer: React.FC<Step4OfferProps> = ({ onNext }) => {
         {/* Product Cover Image */}
         <div className="rounded-xl overflow-hidden border border-slate-200 aspect-[16/10] bg-slate-50 shadow-xs">
           <img
-            src={calligraphyMockup}
-            alt="Apostila Método Caligrafia Fácil"
+            src="https://i.ibb.co/v4G9fypR/Chat-GPT-Image-22-de-jul-de-2026-13-23-43.png"
+            alt="Apostilas Pacote Básico - Método Escrita Perfeita"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
@@ -112,7 +111,7 @@ export const Step4Offer: React.FC<Step4OfferProps> = ({ onNext }) => {
           </p>
           <div className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight my-1">
             <span className="text-base align-top font-bold text-slate-600">R$</span> 27
-            <span className="text-sm font-bold text-slate-600">,00</span>
+            <span className="text-sm font-bold text-slate-600">,90</span>
           </div>
           <span className="text-[10px] text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded-full">
             Pagamento Único • Sem Mensalidades
@@ -129,12 +128,13 @@ export const Step4Offer: React.FC<Step4OfferProps> = ({ onNext }) => {
         </button>
 
         {/* Payment Methods Badges */}
-        <div className="pt-2 text-center border-t border-slate-100">
-          <div className="flex items-center justify-center gap-2 text-[10px] text-slate-400 font-semibold uppercase">
-            <span>🔒 PAGAMENTO SEGURO</span>
-            <span>•</span>
-            <span>PIX / CARTÃO</span>
-          </div>
+        <div className="pt-2 text-center border-t border-slate-100 flex justify-center">
+          <img
+            src="https://i.ibb.co/MyjQG8rD/Chat-GPT-Image-22-de-jul-de-2026-13-33-26.png"
+            alt="Pagamento Seguro PIX / Cartão"
+            className="max-h-12 w-auto object-contain"
+            referrerPolicy="no-referrer"
+          />
         </div>
       </div>
 

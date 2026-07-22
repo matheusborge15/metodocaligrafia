@@ -40,7 +40,7 @@ export const Step5Upsell: React.FC<Step5UpsellProps> = ({
         <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3 space-y-2 opacity-80">
           <div className="flex justify-between items-center border-b border-slate-200 pb-1.5">
             <span className="text-xs font-bold text-slate-700">PACOTE BÁSICO</span>
-            <span className="text-xs font-black text-slate-600">R$ 27,00</span>
+            <span className="text-xs font-black text-slate-600">R$ 27,90</span>
           </div>
           <div className="space-y-1 text-[11px] text-slate-600">
             <div className="flex items-center gap-1.5">
@@ -129,7 +129,7 @@ export const Step5Upsell: React.FC<Step5UpsellProps> = ({
           onClick={onDeclineToBasic}
           className="w-full bg-slate-100 hover:bg-slate-200 active:scale-98 text-slate-600 font-bold text-xs py-3 px-4 rounded-xl transition-all text-center cursor-pointer"
         >
-          Não obrigado, prefiro o Pacote Básico por R$27
+          Não obrigado, prefiro o Pacote Básico por R$ 27,90
         </button>
       </div>
 
