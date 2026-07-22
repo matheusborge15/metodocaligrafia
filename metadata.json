@@ -1,0 +1,6 @@
+{
+  "name": "Método Escrita Perfeita",
+  "description": "Funil de vendas em páginas independentes para o Método Escrita Perfeita.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
