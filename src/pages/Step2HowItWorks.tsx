@@ -1,16 +1,20 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Mail, Printer, Edit3, Gift, CheckCircle2, ChevronLeft, ChevronRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import carrossel1 from '../assets/images/carrossel_1.jpg';
+import carrossel2 from '../assets/images/carrossel_2.jpg';
+import carrossel3 from '../assets/images/carrossel_3.jpg';
+import carrossel4 from '../assets/images/carrossel_4.jpg';
 
 interface Step2HowItWorksProps {
   onNext: () => void;
 }
 
 const CAROUSEL_IMAGES = [
-  'https://i.ibb.co/6cpxw6Py/download-2.jpg',
-  'https://i.ibb.co/GvjnjQhg/Client-Challenge.jpg',
-  'https://i.ibb.co/9mgs1jdg/download-3.jpg',
-  'https://i.ibb.co/ZzjRyPq9/download-4.jpg',
+  carrossel1,
+  carrossel2,
+  carrossel3,
+  carrossel4,
 ];
 
 export const Step2HowItWorks: React.FC<Step2HowItWorksProps> = ({ onNext }) => {

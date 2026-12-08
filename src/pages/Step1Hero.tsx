@@ -1,5 +1,8 @@
 import React from 'react';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import antesCaligrafia from '../assets/images/antes_caligrafia.webp';
+import depoisCaligrafia from '../assets/images/depois_caligrafia.jpg';
+import metodoAtividades from '../assets/images/metodo_atividades.png';
 
 interface Step1HeroProps {
   onNext: () => void;
@@ -41,10 +44,9 @@ export const Step1Hero: React.FC<Step1HeroProps> = ({ onNext }) => {
           </span>
           <div className="rounded-xl overflow-hidden border border-red-200 aspect-[16/9] bg-white">
             <img
-              src="https://i.ibb.co/WWHC8T91/r-p-14-anos-original.webp"
-              alt="r p 14 anos original"
+              src={antesCaligrafia}
+              alt="Antes da caligrafia"
               className="w-full h-full object-cover"
-              referrerPolicy="no-referrer"
             />
           </div>
         </div>
@@ -56,10 +58,9 @@ export const Step1Hero: React.FC<Step1HeroProps> = ({ onNext }) => {
           </span>
           <div className="rounded-xl overflow-hidden border border-emerald-200 aspect-[16/9] bg-white">
             <img
-              src="https://i.ibb.co/HkhrhZN/maxresdefault.jpg"
-              alt="maxresdefault"
+              src={depoisCaligrafia}
+              alt="Depois da caligrafia"
               className="w-full h-full object-cover"
-              referrerPolicy="no-referrer"
             />
           </div>
         </div>
@@ -109,10 +110,9 @@ export const Step1Hero: React.FC<Step1HeroProps> = ({ onNext }) => {
       {/* Image below adult/child pill */}
       <div className="rounded-2xl overflow-hidden border border-slate-200 aspect-[16/10] bg-slate-100 shadow-sm">
         <img
-          src="https://i.ibb.co/C5JvhHd9/Chat-GPT-Image-22-de-jul-de-2026-00-36-11.png"
+          src={metodoAtividades}
           alt="Método Escrita Perfeita Atividades"
           className="w-full h-full object-cover"
-          referrerPolicy="no-referrer"
         />
       </div>
 

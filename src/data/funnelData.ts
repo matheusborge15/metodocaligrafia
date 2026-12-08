@@ -1,4 +1,7 @@
 import { QuizQuestion, Testimonial, FAQItem, PlanFeature } from '../types';
+import avatarMariana from '../assets/images/avatar_mariana.jpg';
+import avatarRoberto from '../assets/images/avatar_roberto.jpg';
+import avatarCarolina from '../assets/images/avatar_carolina.jpg';
 
 export const QUIZ_QUESTIONS: QuizQuestion[] = [
   {
@@ -51,7 +54,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Carolina Mendes',
     city: 'São Paulo - SP',
     role: 'Adulto',
-    avatarUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200',
+    avatarUrl: avatarMariana,
     comment: 'Sempre morri de vergonha da minha letra em reuniões de trabalho. Achava que era "dom" e que eu tinha nascido assim. Em 2 semanas fazendo os exercícios de 10 minutos por dia, meu traço mudou completamente! Hoje assino documentos com orgulho.',
     rating: 5,
     timeAgo: 'Há 2 dias',
@@ -61,7 +64,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Roberto Alencar',
     city: 'Belo Horizonte - MG',
     role: 'Pai/Mãe',
-    avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200',
+    avatarUrl: avatarRoberto,
     comment: 'Comprei para o meu filho de 9 anos que sofria com bronca das professoras na escola. O material é supersimples e divertido de imprimir e treinar. Em menos de um mês as notas de apresentação dele melhoraram e ele pega a caneta com muito mais firmeza.',
     rating: 5,
     timeAgo: 'Há 5 dias',
@@ -71,7 +74,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Mariana Duarte',
     city: 'Curitiba - PR',
     role: 'Estudante',
-    avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
+    avatarUrl: avatarCarolina,
     comment: 'Estudo para concursos e minha letra era uma enganchada horrível. O corretor da prova anterior tirou ponto por ilegibilidade. Esse método ensina o movimento do pulso correto. A diferença é surreal! Super recomendo.',
     rating: 5,
     timeAgo: 'Há 1 semana',

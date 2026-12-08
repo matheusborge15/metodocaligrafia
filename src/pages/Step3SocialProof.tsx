@@ -1,5 +1,7 @@
 import React from 'react';
 import { ArrowRight, Star, Brain, Hand, Lightbulb, Smile, Zap } from 'lucide-react';
+import avatarCarolina from '../assets/images/avatar_carolina.jpg';
+import depoimentoCaderno from '../assets/images/depoimento_caderno.png';
 
 interface Step3SocialProofProps {
   onNext: () => void;
@@ -24,10 +26,9 @@ export const Step3SocialProof: React.FC<Step3SocialProofProps> = ({ onNext }) =>
         <div className="flex items-center justify-between border-b border-slate-200/80 pb-2">
           <div className="flex items-center gap-2">
             <img
-              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80"
+              src={avatarCarolina}
               alt="Carolina Mendes"
               className="w-9 h-9 rounded-full object-cover border border-emerald-400 shadow-xs"
-              referrerPolicy="no-referrer"
             />
             <div>
               <span className="text-xs font-bold text-slate-900 block leading-none">
@@ -50,10 +51,9 @@ export const Step3SocialProof: React.FC<Step3SocialProofProps> = ({ onNext }) =>
         {/* Photo Proof */}
         <div className="rounded-xl overflow-hidden border border-slate-200 aspect-[16/10] bg-white">
           <img
-            src="https://i.ibb.co/DfsZmpfy/Chat-GPT-Image-22-de-jul-de-2026-12-57-24.png"
+            src={depoimentoCaderno}
             alt="Caderno com exercícios"
             className="w-full h-full object-cover"
-            referrerPolicy="no-referrer"
           />
         </div>
       </div>

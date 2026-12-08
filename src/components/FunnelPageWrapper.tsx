@@ -1,5 +1,6 @@
 import React from 'react';
 import { ShieldCheck, Lock, CheckCircle2, ArrowLeft } from 'lucide-react';
+import logoEscritaPerfeita from '../assets/images/logo_escrita_perfeita.png';
 
 interface FunnelPageWrapperProps {
   children: React.ReactNode;
@@ -12,10 +13,9 @@ interface FunnelPageWrapperProps {
 export const HeaderLogo: React.FC = () => (
   <div className="flex flex-col items-center justify-center pt-1 pb-3 border-b border-slate-100">
     <img
-      src="https://i.ibb.co/pjz1n48L/Chat-GPT-Image-22-de-jul-de-2026-13-18-50.png"
+      src={logoEscritaPerfeita}
       alt="Método Escrita Perfeita Logo"
       className="max-h-32 sm:max-h-40 w-auto max-w-[340px] object-contain transition-all"
-      referrerPolicy="no-referrer"
     />
   </div>
 );

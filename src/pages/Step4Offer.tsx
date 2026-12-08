@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, ShieldCheck, ChevronDown, ChevronUp, Check, Lock } from 'lucide-react';
 import { FAQ_ITEMS } from '../data/funnelData';
+import pacoteBasico from '../assets/images/pacote_basico.png';
+import pagamentoSeguro from '../assets/images/pagamento_seguro.png';
 
 interface Step4OfferProps {
   onNext: () => void;
@@ -63,10 +65,9 @@ export const Step4Offer: React.FC<Step4OfferProps> = ({ onNext }) => {
         {/* Product Cover Image */}
         <div className="rounded-xl overflow-hidden border border-slate-200 aspect-[16/10] bg-slate-50 shadow-xs">
           <img
-            src="https://i.ibb.co/v4G9fypR/Chat-GPT-Image-22-de-jul-de-2026-13-23-43.png"
+            src={pacoteBasico}
             alt="Apostilas Pacote Básico - Método Escrita Perfeita"
             className="w-full h-full object-cover"
-            referrerPolicy="no-referrer"
           />
         </div>
 
@@ -130,10 +131,9 @@ export const Step4Offer: React.FC<Step4OfferProps> = ({ onNext }) => {
         {/* Payment Methods Badges */}
         <div className="pt-2 text-center border-t border-slate-100 flex justify-center">
           <img
-            src="https://i.ibb.co/MyjQG8rD/Chat-GPT-Image-22-de-jul-de-2026-13-33-26.png"
+            src={pagamentoSeguro}
             alt="Pagamento Seguro PIX / Cartão"
             className="max-h-12 w-auto object-contain"
-            referrerPolicy="no-referrer"
           />
         </div>
       </div>
